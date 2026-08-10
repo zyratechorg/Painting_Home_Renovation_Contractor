@@ -9,40 +9,47 @@
    ============================================ */
 :root {
     /* Brand Colors */
-    --primary-color: #1A5276; /* Darker Sage Green for accessibility */
-    --secondary-color: #F8F9F9; /* Warm Sand */
-    --accent-color: #E67E22; /* Soft Terracotta */
-    --hover-color: #2980B9; /* Army Green */
-    
+    --primary-color: #1A5276;
+    /* Darker Sage Green for accessibility */
+    --secondary-color: #F8F9F9;
+    /* Warm Sand */
+    --accent-color: #E67E22;
+    /* Soft Terracotta */
+    --hover-color: #2980B9;
+    /* Army Green */
+
     /* Functional Colors (Light Mode) */
     --bg-color: #FCF9F3;
-    --text-color: #2D3436; /* Darker for better contrast */
+    --text-color: #2D3436;
+    /* Darker for better contrast */
     --text-muted: #636E72;
     --border-color: #EAE3D2;
     --card-bg: #FFFFFF;
     --nav-bg: rgba(252, 249, 243, 0.95);
     --accordion-icon-filter: none;
-    
+
     /* Spacing */
     --spacer: 8px;
     --radius-sm: 8px;
     --radius-md: 16px;
     --radius-lg: 24px;
-    
+
     /* Transitions */
     --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 /* Dark Mode Variables */
 [data-bs-theme="dark"] {
-    --primary-color: #1A5276; 
-    --secondary-color: #1A1A1A; /* Changed from #F8F9F9 to fix white sections */
+    --primary-color: #1A5276;
+    --secondary-color: #1A1A1A;
+    /* Changed from #F8F9F9 to fix white sections */
     --accent-color: #E67E22;
     --hover-color: #2980B9;
-    
+
     --bg-color: #121212;
     --text-color: #F5F5F5;
-    --text-muted: #D1D8DB; /* Increased brightness for dark mode contrast */
+    --text-muted: #D1D8DB;
+    /* Increased brightness for dark mode contrast */
     --border-color: #2D3436;
     --card-bg: #1E1E1E;
     --nav-bg: rgba(18, 18, 18, 0.95);
@@ -69,7 +76,13 @@ body {
     overflow-x: hidden;
 }
 
-h1, h2, h3, h4, h5, h6, .brand-font {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.brand-font {
     font-family: 'Playfair Display', serif;
     font-weight: 700;
     color: var(--text-color);
@@ -251,7 +264,8 @@ h1, h2, h3, h4, h5, h6, .brand-font {
     color: #fff !important;
 }
 
-.btn-primary:hover, .btn-primary:focus {
+.btn-primary:hover,
+.btn-primary:focus {
     background-color: #769075;
     border-color: #769075;
     transform: translateY(-2px);
@@ -269,15 +283,18 @@ h1, h2, h3, h4, h5, h6, .brand-font {
     border-color: #E6DBC0 !important;
 }
 
-.btn-outline-primary, .btn-outline-secondary {
+.btn-outline-primary,
+.btn-outline-secondary {
     color: var(--primary-color);
     border-color: var(--primary-color);
     background-color: transparent;
 }
 
-.btn-outline-primary:hover, .btn-outline-primary:focus,
+.btn-outline-primary:hover,
+.btn-outline-primary:focus,
 .btn-outline-primary:active,
-.btn-outline-secondary:hover, .btn-outline-secondary:focus,
+.btn-outline-secondary:hover,
+.btn-outline-secondary:focus,
 .btn-outline-secondary:active {
     color: #fff !important;
     background-color: var(--primary-color) !important;
@@ -378,7 +395,8 @@ h1, h2, h3, h4, h5, h6, .brand-font {
 }
 
 /* Icon Toggle Buttons */
-#theme-toggle, #rtl-toggle {
+#theme-toggle,
+#rtl-toggle {
     width: 36px;
     height: 36px;
     padding: 0;
@@ -388,17 +406,18 @@ h1, h2, h3, h4, h5, h6, .brand-font {
     transition: var(--transition);
 }
 
-[data-bs-theme="dark"] #theme-toggle, 
+[data-bs-theme="dark"] #theme-toggle,
 [data-bs-theme="dark"] #rtl-toggle {
     border-color: rgba(255, 255, 255, 0.2);
     color: var(--text-color);
 }
 
-[data-bs-theme="dark"] #theme-toggle:hover, 
+[data-bs-theme="dark"] #theme-toggle:hover,
 [data-bs-theme="dark"] #rtl-toggle:hover {
     background-color: var(--primary-color);
     border-color: var(--primary-color);
-    color: #000; /* Dark text on light sage background */
+    color: #000;
+    /* Dark text on light sage background */
 }
 
 /* Navbar */
@@ -406,7 +425,8 @@ h1, h2, h3, h4, h5, h6, .brand-font {
     background-color: var(--nav-bg);
     border-bottom: 1px solid var(--border-color);
     padding: 1.2rem 0;
-    transition: all 0.4s ease; /* Added for smooth scrolling effect */
+    transition: all 0.4s ease;
+    /* Added for smooth scrolling effect */
     z-index: 1030;
 }
 
@@ -430,7 +450,7 @@ h1, h2, h3, h4, h5, h6, .brand-font {
 
 .navbar.scrolled {
     padding: 0.8rem 0;
-    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
 }
 
 .support-journey-frame {
@@ -558,10 +578,12 @@ h1, h2, h3, h4, h5, h6, .brand-font {
     #offcanvasNavbar .navbar-nav {
         gap: 0.85rem;
     }
+
     #offcanvasNavbar .login-btn,
     #offcanvasNavbar .nav-link.btn {
         width: 100%;
     }
+
     #offcanvasNavbar .nav-controls {
         margin-top: 1.25rem;
         padding-top: 1rem;
@@ -574,14 +596,16 @@ h1, h2, h3, h4, h5, h6, .brand-font {
     content: '';
     position: absolute;
     width: 0;
-    height: 3px; /* Slightly thicker as per reference image */
+    height: 3px;
+    /* Slightly thicker as per reference image */
     bottom: -5px;
     left: 0;
     background-color: var(--primary-color);
     transition: width 0.3s;
 }
 
-.nav-link:not(.btn):not(.login-btn).active::after, .nav-link:not(.btn):not(.login-btn):hover::after {
+.nav-link:not(.btn):not(.login-btn).active::after,
+.nav-link:not(.btn):not(.login-btn):hover::after {
     width: 100%;
 }
 
@@ -637,7 +661,7 @@ h1, h2, h3, h4, h5, h6, .brand-font {
     line-height: 1;
 }
 
-.d-flex:hover > .contact-icon-wrap {
+.d-flex:hover>.contact-icon-wrap {
     box-shadow: 0 12px 32px rgba(74, 93, 74, 0.35);
     transform: translateY(-2px);
 }
@@ -702,7 +726,7 @@ h1, h2, h3, h4, h5, h6, .brand-font {
         text-align: center;
     }
 
-.contact-info .d-flex.align-items-start {
+    .contact-info .d-flex.align-items-start {
         align-items: center !important;
         justify-content: center !important;
     }
@@ -717,13 +741,13 @@ h1, h2, h3, h4, h5, h6, .brand-font {
     }
 
     .contact-socials,
-    .contact-info + .social-links {
+    .contact-info+.social-links {
         justify-content: center;
         width: 100%;
     }
 
     .contact-socials .btn,
-    .contact-info + .social-links .btn {
+    .contact-info+.social-links .btn {
         margin: 0 0.35rem;
     }
 }
@@ -796,7 +820,7 @@ h1, h2, h3, h4, h5, h6, .brand-font {
 
 .card:hover {
     transform: translateY(-8px);
-    box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
 }
 
 .pricing-section .card {
@@ -842,7 +866,8 @@ h1, h2, h3, h4, h5, h6, .brand-font {
 }
 
 /* Form Controls */
-.form-control, .form-select {
+.form-control,
+.form-select {
     background-color: var(--card-bg);
     border: 1px solid var(--border-color);
     border-radius: var(--radius-sm);
@@ -858,10 +883,21 @@ h1, h2, h3, h4, h5, h6, .brand-font {
 }
 
 /* Theme Utilities */
-.bg-theme { background-color: var(--bg-color) !important; }
-.bg-card-theme { background-color: var(--card-bg) !important; }
-.text-theme { color: var(--text-color) !important; }
-.text-muted-theme { color: var(--text-muted) !important; }
+.bg-theme {
+    background-color: var(--bg-color) !important;
+}
+
+.bg-card-theme {
+    background-color: var(--card-bg) !important;
+}
+
+.text-theme {
+    color: var(--text-color) !important;
+}
+
+.text-muted-theme {
+    color: var(--text-muted) !important;
+}
 
 #scrollTopBtn {
     position: fixed;
@@ -923,7 +959,8 @@ h1, h2, h3, h4, h5, h6, .brand-font {
 
 [data-bs-theme="dark"] .navbar-brand.text-primary-color,
 [data-bs-theme="dark"] .text-primary-color {
-    color: #5DADE2 !important; /* Lighter blue for dark mode visibility */
+    color: #5DADE2 !important;
+    /* Lighter blue for dark mode visibility */
 }
 
 [data-bs-theme="dark"] .dropdown-item:hover {
@@ -948,7 +985,8 @@ h1, h2, h3, h4, h5, h6, .brand-font {
 }
 
 [data-bs-theme="dark"] .bg-opacity-10 {
-    --bs-bg-opacity: 0.2; /* Increase icon-box visibility in dark mode */
+    --bs-bg-opacity: 0.2;
+    /* Increase icon-box visibility in dark mode */
 }
 
 /* ============================================
@@ -1038,24 +1076,34 @@ h1, h2, h3, h4, h5, h6, .brand-font {
 /* Preloader */
 #preloader {
     position: fixed;
-    top: 0; left: 0; width: 100%; height: 100%;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
     background: var(--bg-color);
     z-index: 9999;
     display: flex;
-    align-items: center; justify-content: center;
+    align-items: center;
+    justify-content: center;
     transition: opacity 0.5s ease-out;
 }
 
 .loader-leaf {
-    width: 40px; height: 40px;
+    width: 40px;
+    height: 40px;
     border: 4px solid var(--primary-color);
     border-radius: 50% 0 50% 0;
     animation: rotate 2s infinite ease-in-out;
 }
 
 @keyframes rotate {
-    0% { transform: rotate(0deg); }
-    100% { transform: rotate(360deg); }
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
 }
 
 /* ============================================
@@ -1080,18 +1128,39 @@ h1, h2, h3, h4, h5, h6, .brand-font {
 /* ============================================
    UTILITIES
    ============================================ */
-.text-primary-color { color: var(--primary-color); }
-.bg-primary-color { background-color: var(--primary-color); }
-.bg-accent-color { background-color: var(--accent-color) !important; }
-.bg-soft { background-color: var(--secondary-color); }
+.text-primary-color {
+    color: var(--primary-color);
+}
 
-.rounded-circle { border-radius: 50% !important; }
+.bg-primary-color {
+    background-color: var(--primary-color);
+}
+
+.bg-accent-color {
+    background-color: var(--accent-color) !important;
+}
+
+.bg-soft {
+    background-color: var(--secondary-color);
+}
+
+.rounded-circle {
+    border-radius: 50% !important;
+}
 
 /* Responsive adjustments */
 @media (max-width: 640px) {
-    .section-title { font-size: 1.8rem; }
-    .hero-section { padding: 120px 0 60px; }
-    .hero-title { font-size: 2.2rem; }
+    .section-title {
+        font-size: 1.8rem;
+    }
+
+    .hero-section {
+        padding: 120px 0 60px;
+    }
+
+    .hero-title {
+        font-size: 2.2rem;
+    }
 }
 
 .team-photo {
@@ -1100,3 +1169,12 @@ h1, h2, h3, h4, h5, h6, .brand-font {
     object-fit: cover;
 }
 
+/* Dark mode navbar toggler fix */
+[data-bs-theme="dark"] .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.75%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+    filter: none !important;
+}
+
+[data-bs-theme="dark"] .navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.3) !important;
+}
