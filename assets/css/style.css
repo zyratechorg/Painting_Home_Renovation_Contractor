@@ -36,9 +36,9 @@
 /* Dark Mode Variables */
 [data-bs-theme="dark"] {
     --primary-color: #1A5276; 
-    --secondary-color: #F8F9F9;
+    --secondary-color: #1A1A1A; /* Changed from #F8F9F9 to fix white sections */
     --accent-color: #E67E22;
-    --hover-color: #2980B9; /* Lighter Army Green for dark mode */
+    --hover-color: #2980B9;
     
     --bg-color: #121212;
     --text-color: #F5F5F5;
@@ -66,6 +66,7 @@ body {
     line-height: 1.6;
     margin: 0;
     transition: var(--transition);
+    overflow-x: hidden;
 }
 
 h1, h2, h3, h4, h5, h6, .brand-font {
@@ -442,13 +443,31 @@ h1, h2, h3, h4, h5, h6, .brand-font {
 
 .support-journey-frame .support-journey-card {
     border: none;
-    background-color: transparent;
+    background-color: #fff;
     padding: 1.75rem;
     border-radius: 1rem;
     min-height: 100%;
     display: flex;
     flex-direction: column;
+    justify-content: flex-start;
     gap: 0.75rem;
+}
+
+[data-bs-theme="dark"] .support-journey-frame {
+    background: var(--card-bg);
+    border-color: var(--border-color);
+}
+
+[data-bs-theme="dark"] .support-journey-card {
+    background-color: var(--bg-color) !important;
+    border-color: var(--border-color) !important;
+}
+
+.support-journey-frame .support-journey-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 0.5rem;
 }
 
 .support-journey-frame .support-journey-card h4 {
@@ -896,9 +915,15 @@ h1, h2, h3, h4, h5, h6, .brand-font {
     border: 1px solid var(--border-color);
 }
 
-[data-bs-theme="dark"] .offcanvas .nav-link:not(.btn):not(.login-btn),
-[data-bs-theme="dark"] .dropdown-item {
+[data-bs-theme="dark"] .nav-link:not(.btn):not(.login-btn),
+[data-bs-theme="dark"] .dropdown-item,
+[data-bs-theme="dark"] .text-primary-color {
     color: var(--text-color) !important;
+}
+
+[data-bs-theme="dark"] .navbar-brand.text-primary-color,
+[data-bs-theme="dark"] .text-primary-color {
+    color: #5DADE2 !important; /* Lighter blue for dark mode visibility */
 }
 
 [data-bs-theme="dark"] .dropdown-item:hover {
@@ -1067,5 +1092,11 @@ h1, h2, h3, h4, h5, h6, .brand-font {
     .section-title { font-size: 1.8rem; }
     .hero-section { padding: 120px 0 60px; }
     .hero-title { font-size: 2.2rem; }
+}
+
+.team-photo {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
 }
 

@@ -43,12 +43,11 @@
 
     <!-- Theme & RTL Controls (Top Right) -->
     <div class="auth-header-controls">
-        <div class="d-flex gap-2">
+        <div class="d-flex gap-2 align-items-center">
+            <button class="btn btn-sm px-2 py-1 fw-bold" id="rtl-toggle" title="Toggle RTL"
+                style="border: none; font-size: 0.75rem; letter-spacing: 0.5px; background: transparent; color: inherit;">RTL</button>
             <button class="btn btn-sm btn-outline-secondary rounded-circle" id="theme-toggle" title="Toggle Theme">
                 <i class="bi bi-moon-stars"></i>
-            </button>
-            <button class="btn btn-sm btn-outline-secondary rounded-circle" id="rtl-toggle" title="Toggle RTL">
-                <i class="bi bi-text-indent-right"></i>
             </button>
         </div>
     </div>
@@ -64,15 +63,9 @@
 
         <form class="needs-validation" novalidate onsubmit="event.preventDefault(); window.location.href='dashboard.html';">
             <!-- Full Name -->
-            <div class="row">
-                <div class="col-6 mb-3">
-                    <label class="form-label small fw-bold">First Name</label>
-                    <input type="text" class="form-control" placeholder="First" required>
-                </div>
-                <div class="col-6 mb-3">
-                    <label class="form-label small fw-bold">Last Name</label>
-                    <input type="text" class="form-control" placeholder="Last" required>
-                </div>
+            <div class="mb-3">
+                <label class="form-label small fw-bold">Full Name</label>
+                <input type="text" class="form-control" placeholder="Enter your full name" required>
             </div>
 
             <!-- Email Input -->
@@ -115,7 +108,7 @@
             <!-- Social Logins (UI Only) -->
             <div class="text-center position-relative mb-4">
                 <hr class="opacity-10">
-                <span class="position-absolute top-50 start-50 translate-middle bg-card-theme px-2 small text-muted px-3">or continue with</span>
+                <span class="position-absolute top-50 start-50 translate-middle bg-card-theme px-3 small text-muted text-nowrap">or continue with</span>
             </div>
 
             <div class="row g-3 mb-4">
@@ -133,7 +126,7 @@
 
             <p class="text-center mt-4 mb-0 small text-muted">
                 Already have an account?
-                <a href="login.html" class="login-highlight">Login</a>
+                <a href="login.html" class="text-primary-color fw-bold text-decoration-none">Login</a>
             </p>
         </form>
     </div>

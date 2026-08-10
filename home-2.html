@@ -48,7 +48,7 @@
                     <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
                 </div>
                 <div class="offcanvas-body">
-                    <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                    <ul class="navbar-nav justify-content-end align-items-center flex-grow-1 pe-3">
                         <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
                         <li class="nav-item"><a class="nav-link" href="home-2.html" class="active" aria-current="page">Home 2</a></li>
                         <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
@@ -56,20 +56,16 @@
                         <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
                         <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
                         <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-                        <li class="nav-item ms-lg-3">
+                        <li class="nav-item d-flex align-items-center gap-2 ms-lg-3 mt-3 mt-lg-0">
+                            <button class="btn btn-sm px-2 py-1 fw-bold" id="rtl-toggle" title="Toggle RTL" style="border: none; font-size: 0.75rem; letter-spacing: 0.5px; background: transparent; color: inherit;">RTL</button>
+                            <button class="btn btn-sm btn-outline-secondary rounded-circle" id="theme-toggle" title="Toggle Theme">
+                                <i class="bi bi-moon-stars"></i>
+                            </button>
+                        </li>
+                        <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
                             <a class="nav-link btn login-btn px-4 fw-semibold" href="login.html">Login</a>
                         </li>
                     </ul>
-
-                    <!-- Theme & RTL Controls -->
-                    <div class="d-flex align-items-center nav-controls mt-3 mt-lg-0 ms-lg-3 gap-2">
-                        <button class="btn btn-sm btn-outline-secondary rounded-circle" id="theme-toggle" title="Toggle Theme">
-                            <i class="bi bi-moon-stars"></i>
-                        </button>
-                        <button class="btn btn-sm btn-outline-secondary rounded-circle" id="rtl-toggle" title="Toggle RTL">
-                            <i class="bi bi-text-indent-right"></i>
-                        </button>
-                    </div>
                 </div>
             </div>
         </div>
@@ -78,8 +74,8 @@
     <!-- Parallax Hero -->
     <section class="parallax-hero">
         <div class="container text-center">
-            <h1 class="hero-title brand-font mb-4">A Sacred Space for Your Birth</h1>
-            <p class="lead mb-5 px-md-5">Elevating the birth experience through premium holistic support and unparalleled dedication to your family's journey.</p>
+            <h1 class="hero-title brand-font mb-4">A Flawless Finish for Your Home</h1>
+            <p class="lead mb-5 px-md-5">Elevating your living spaces through premium professional painting and unparalleled dedication to your home renovation journey.</p>
             <div class="hero-cta-group d-flex flex-wrap gap-3 justify-content-center">
                 <a href="#holistic" class="btn btn-primary btn-lg">Explore Experience</a>
                 <a href="contact.html" class="btn btn-outline-light btn-lg">Consult Locally</a>
@@ -96,7 +92,7 @@
             </div>
             <div class="row align-items-center mb-5">
                 <div class="col-lg-6 mb-4 mb-lg-0">
-                    <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=60&w=600&auto=format&fit=crop&fm=webp" class="img-fluid rounded-lg shadow-sm" alt="Yoga and Wellness">
+                    <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=60&w=600&auto=format&fit=crop&fm=webp" class="img-fluid rounded-lg shadow-sm w-100" style="height: 400px; object-fit: cover;" alt="Yoga and Wellness">
                 </div>
                 <div class="col-lg-6 ps-lg-5">
                     <h3 class="brand-font mb-3">Nurturing the Body</h3>
@@ -115,7 +111,7 @@
             </div>
             <div class="row align-items-center flex-row-reverse">
                 <div class="col-lg-6 mb-4 mb-lg-0">
-                    <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?q=60&w=400&auto=format&fit=crop&fm=webp" class="img-fluid rounded-lg shadow-sm" alt="Painting Support">
+                    <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?q=60&w=400&auto=format&fit=crop&fm=webp" class="img-fluid rounded-lg shadow-sm w-100" style="height: 400px; object-fit: cover;" alt="Painting Support">
                 </div>
                 <div class="col-lg-6 pe-lg-5">
                     <h3 class="brand-font mb-3">Empowering the Mind</h3>
@@ -177,39 +173,39 @@
             <div class="support-journey-frame mt-4">
                 <div class="row g-4 text-center">
                     <div class="col-12 col-md-6 col-lg-3">
-                        <div class="support-journey-card p-4 border border-light rounded-lg shadow-sm h-100 bg-body-tertiary hover-lift">
-                            <div class="mb-3">
-                                <i class="bi bi-chat-dots fs-1 text-primary-color"></i>
+                        <div class="support-journey-card border border-light rounded-lg shadow-sm h-100 bg-body-tertiary hover-lift overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?q=60&w=400&auto=format&fit=crop&fm=webp" class="img-fluid w-100 object-fit-cover" style="height: 160px;" alt="Free Quote">
+                            <div class="p-4">
+                                <h4 class="brand-font fs-5">Free Quote</h4>
+                                <p class="small text-muted mb-0">Get a comprehensive, transparent estimate for your painting or renovation project with zero obligations.</p>
                             </div>
-                            <h4 class="brand-font fs-5">Free Quote</h4>
-                            <p class="small text-muted mb-0">A complementary consultation to ensure our energies and birth philosophies align perfectly.</p>
                         </div>
                     </div>
                     <div class="col-12 col-md-6 col-lg-3">
-                        <div class="support-journey-card p-4 border border-light rounded-lg shadow-sm h-100 bg-body-tertiary hover-lift">
-                            <div class="mb-3">
-                                <i class="bi bi-journal-check fs-1 text-primary-color"></i>
+                        <div class="support-journey-card border border-light rounded-lg shadow-sm h-100 bg-body-tertiary hover-lift overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?q=60&w=400&auto=format&fit=crop&fm=webp" class="img-fluid w-100 object-fit-cover" style="height: 160px;" alt="Project Planning">
+                            <div class="p-4">
+                                <h4 class="brand-font fs-5">Project Planning</h4>
+                                <p class="small text-muted mb-0">Collaborate with our designers to choose the perfect color palettes, materials, and timeline.</p>
                             </div>
-                            <h4 class="brand-font fs-5">Project Planning</h4>
-                            <p class="small text-muted mb-0">Deep-dive prenatal sessions to outline your preferences, fears, and ultimate birth goals.</p>
                         </div>
                     </div>
                     <div class="col-12 col-md-6 col-lg-3">
-                        <div class="support-journey-card p-4 border border-light rounded-lg shadow-sm h-100 bg-body-tertiary hover-lift">
-                            <div class="mb-3">
-                                <i class="bi bi-heart-pulse fs-1 text-primary-color"></i>
+                        <div class="support-journey-card border border-light rounded-lg shadow-sm h-100 bg-body-tertiary hover-lift overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?q=60&w=400&auto=format&fit=crop&fm=webp" class="img-fluid w-100 object-fit-cover" style="height: 160px;" alt="Execution">
+                            <div class="p-4">
+                                <h4 class="brand-font fs-5">Execution</h4>
+                                <p class="small text-muted mb-0">Our skilled painters and contractors work efficiently, maintaining a clean workspace and extreme attention to detail.</p>
                             </div>
-                            <h4 class="brand-font fs-5">Execution</h4>
-                            <p class="small text-muted mb-0">Continuous, unwavering physical and emotional support from active labor until your baby rests in your arms.</p>
                         </div>
                     </div>
                     <div class="col-12 col-md-6 col-lg-3">
-                        <div class="support-journey-card p-4 border border-light rounded-lg shadow-sm h-100 bg-body-tertiary hover-lift">
-                            <div class="mb-3">
-                                <i class="bi bi-moon-stars fs-1 text-primary-color"></i>
+                        <div class="support-journey-card border border-light rounded-lg shadow-sm h-100 bg-body-tertiary hover-lift overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?q=60&w=400&auto=format&fit=crop&fm=webp" class="img-fluid w-100 object-fit-cover" style="height: 160px;" alt="Waterproofing Services">
+                            <div class="p-4">
+                                <h4 class="brand-font fs-5">Waterproofing Services</h4>
+                                <p class="small text-muted mb-0">Final quality inspection and cleanup to ensure a flawless finish, lasting protection, and complete satisfaction.</p>
                             </div>
-                            <h4 class="brand-font fs-5">Waterproofing Services</h4>
-                            <p class="small text-muted mb-0">Follow-up visits to ensure healing, assist with feeding, and process your transformative birthing experience.</p>
                         </div>
                     </div>
                 </div>
