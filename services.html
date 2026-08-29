@@ -22,8 +22,8 @@
     <!-- Header (Standard) -->
     <nav class="navbar navbar-expand-xl fixed-top shadow-sm bg-white">
         <div class="container">
-            <a class="navbar-brand brand-font fs-3 text-primary-color" href="index.html">
-                <i class="bi bi-house-door-fill me-2"></i>ProPaint
+            <a class="navbar-brand brand-font fs-3 text-primary-color d-inline-flex align-items-center gap-2" href="index.html">
+                <i class="bi bi-house-door-fill"></i><span>ProPaint</span>
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
@@ -58,10 +58,11 @@
     </nav>
 
     <!-- Page Header -->
-    <section class="py-5 mt-5 bg-soft">
-        <div class="container text-center py-4">
-            <h1 class="brand-font display-4">Our Services</h1>
-            <p class="text-muted lead mx-auto" style="max-width: 700px;">Comprehensive care for every step of your journey, from the first trimester through the fourth.</p>
+    <section class="py-5 mt-5 position-relative overflow-hidden text-white" style="background: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url('https://images.unsplash.com/photo-1589939705384-5185137a7f0f?q=60&w=1200&auto=format&fit=crop&fm=webp') center/cover no-repeat; min-height: 380px; display: flex; align-items: center; justify-content: center;">
+        <div class="container text-center py-4 text-white">
+            <span class="badge bg-primary-color mb-3 px-3 py-2 text-uppercase" style="letter-spacing: 2px;">Professional Services</span>
+            <h1 class="brand-font display-4 text-white">Our Services</h1>
+            <p class="text-white opacity-75 lead mx-auto" style="max-width: 700px;">Comprehensive care for every step of your residential and commercial renovation journey.</p>
         </div>
     </section>
 
@@ -205,7 +206,7 @@
             <div class="row g-4">
                 <!-- Step 1 -->
                 <div class="col-md-3">
-                    <div class="process-card p-4">
+                    <div class="card bg-card-theme border-0 shadow-sm p-4 h-100">
                         <div class="display-4 text-primary-color mb-3"><i class="bi bi-chat-heart"></i></div>
                         <h4 class="brand-font">Initial Connection</h4>
                         <p class="text-muted small">A free consult to see if we're a perfect match for your journey.</p>
@@ -213,7 +214,7 @@
                 </div>
                 <!-- Step 2 -->
                 <div class="col-md-3">
-                    <div class="process-card p-4 border-start border-md-0">
+                    <div class="card bg-card-theme border-0 shadow-sm p-4 h-100">
                         <div class="display-4 text-primary-color mb-3"><i class="bi bi-journal-text"></i></div>
                         <h4 class="brand-font">Prenatal Planning</h4>
                         <p class="text-muted small">Crafting your birth vision and building trust together.</p>
@@ -221,7 +222,7 @@
                 </div>
                 <!-- Step 3 -->
                 <div class="col-md-3">
-                    <div class="process-card p-4 border-start border-md-0">
+                    <div class="card bg-card-theme border-0 shadow-sm p-4 h-100">
                         <div class="display-4 text-primary-color mb-3"><i class="bi bi-heart-fill"></i></div>
                         <h4 class="brand-font">Continuous Support</h4>
                         <p class="text-muted small">Unwavering care before, during, and right after birth.</p>
@@ -229,10 +230,42 @@
                 </div>
                 <!-- Step 4 -->
                 <div class="col-md-3">
-                    <div class="process-card p-4 border-start border-md-0">
+                    <div class="card bg-card-theme border-0 shadow-sm p-4 h-100">
                         <div class="display-4 text-primary-color mb-3"><i class="bi bi-house-heart"></i></div>
                         <h4 class="brand-font">Postpartum Ease</h4>
                         <p class="text-muted small">Nurturing your transition into parenthood and new life.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workmanship Guarantee & Service Assurance -->
+    <section class="py-5 bg-card-theme border-top border-bottom">
+        <div class="container text-center">
+            <span class="badge bg-primary-color mb-3 px-3 py-2 text-uppercase" style="letter-spacing: 2px;">Why Choose Us</span>
+            <h2 class="section-title d-inline-block mx-auto mb-4">Our Service Guarantees</h2>
+            <p class="text-muted mx-auto mb-5" style="max-width: 600px;">We stand behind every project with our triple-tier quality assurance promise.</p>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-4">
+                    <div class="p-4 rounded-3 border bg-body h-100 shadow-sm">
+                        <i class="bi bi-shield-fill-check display-4 text-primary-color mb-3 d-block"></i>
+                        <h4 class="brand-font mb-2">5-Year Quality Warranty</h4>
+                        <p class="small text-muted mb-0">Complete protection against peeling, blistering, and fading on all painted surfaces.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 rounded-3 border bg-body h-100 shadow-sm">
+                        <i class="bi bi-clock-history display-4 text-primary-color mb-3 d-block"></i>
+                        <h4 class="brand-font mb-2">On-Time Completion</h4>
+                        <p class="small text-muted mb-0">We respect your schedule and guarantee project completion strictly within agreed timelines.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 rounded-3 border bg-body h-100 shadow-sm">
+                        <i class="bi bi-award-fill display-4 text-primary-color mb-3 d-block"></i>
+                        <h4 class="brand-font mb-2">100% Color Match Guarantee</h4>
+                        <p class="small text-muted mb-0">Precision color matching technology ensuring the exact shade and finish you envisioned.</p>
                     </div>
                 </div>
             </div>
